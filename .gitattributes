@@ -1,0 +1,8 @@
+* text=auto
+*.m text eol=lf
+*.md text eol=lf
+*.STEP -text -diff
+*.SLDPRT binary
+*.SLDASM binary
+*.slx binary
+*.STL binary
