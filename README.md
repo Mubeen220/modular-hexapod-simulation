@@ -1,0 +1,58 @@
+# Modular Hexapod Simulation
+
+A master's research project on a lightweight six-legged robot with **18 revolute joints**. The project includes the SolidWorks design, static analysis of PLA components, a MATLAB/Simscape Multibody model, and a ROS URDF export.
+
+![Simscape animation showing the two alternating tripods](media/tripod-preview.gif)
+
+[CAD render](media/hexapod-cad.png) ? [Full tripod demo (AVI)](media/alternating-tripod.avi) · [Single-leg demo (AVI)](media/single-leg.avi) · [Project poster (PDF)](docs/project-poster.pdf)
+
+## Run the simulation
+
+Use **MATLAB R2025b** with **Simulink**, **Simscape**, and **Simscape Multibody**. Open the repository root as the MATLAB current folder, then run:
+
+```matlab
+addpath('simulation')
+out = run_demo;
+```
+
+Open the Mechanics Explorer or Multibody Explorer for the model to view the motion. If the viewer does not open automatically, use the model's Simscape Multibody visualization controls. The launcher loads the CAD-based assembly and supplies the joint trajectories. The STEP files needed by the assembly sit beside the model.
+
+Try a standing pose or a slower tripod cycle:
+
+```matlab
+out = run_demo(Mode="neutral", Duration=5);
+out = run_demo(Period=3, Duration=12, Amplitudes=[0.20 0.30 0.40]);
+```
+
+Periods and durations are in seconds. Amplitudes are in radians, in **coxa, femur, tibia** order. The original MATLAB scripts remain alongside the launcher for comparison.
+
+## What the demos show
+
+Each leg uses a coxa, femur, and tibia. The full demo alternates legs **1, 3, 5** with **2, 4, 6** on a two-second cycle. The chassis stays in place during this demonstration of joint coordination. The single-leg recording shows articulation from the side.
+
+The demo prescribes joint positions. Ground contact, forward displacement, and dynamic walking stability are open validation tasks. The URDF is a geometry and kinematic export with zero-valued joint limits. See the [URDF notes](ros/README.md) before using it for motion.
+
+## Structural results
+
+| PLA component | Peak von Mises stress (MPa) | Max. displacement (mm) | Min. factor of safety |
+| --- | ---: | ---: | ---: |
+| Body plate | 0.296 | 0.00503 | 202.9 |
+| Coxa | 13.05 | 0.798 | 4.60 |
+| Femur | 10.70 | 1.064 | 5.61 |
+| Tibia | 0.461 | 0.00582 | 130.3 |
+
+These are separate static SimulationXpress load cases, using the fixtures and PLA properties documented in the [structural studies](docs/structural-studies). See also the [material comparison](docs/material-comparison.pdf).
+
+## Repository guide
+
+| Path | Contents |
+| --- | --- |
+| [cad/](cad) | Full robot and single-leg assemblies, with SolidWorks part files |
+| [simulation/](simulation) | Simscape model, STEP geometry, imported data, original scripts, and demo launcher |
+| [ros/](ros) | URDF, STL meshes, and ROS 1 launch files |
+| [docs/](docs) | Poster, material comparison, structural studies, and references |
+| [media/](media) | Demo recordings, assembly renders, and simulation figures |
+
+To extend the project, see [Contributing](CONTRIBUTING.md) and the [model and gait notes](simulation/README.md). A reuse license is pending confirmation of the sharing rights for the project files.
+
+**Muhammad Mubeen Rubbani** · M2 MMVAI, Université d’Évry Paris-Saclay · Supervised by Dr. Maya Sleiman, with KALYSTA

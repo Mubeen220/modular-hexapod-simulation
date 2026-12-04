@@ -1,0 +1,11 @@
+.env
+.env.*
+*.asv
+*.autosave
+*.slxc
+*.slx.original
+slprj/
+*.log
+~$*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2849 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="12/19/25||11:01:09" using="Simscape Multibody Link Version 7.4" from="SolidWorks 33.5.0"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="Hexapod FULL WORKING" uid="Hexapod FULL WORKING" version="1003">
+<AssemblyFile name="Hexapod FULL WORKING.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="Femur-1" uid="Femur-1" entityUid="Femur*:*Default">
+<Transform>
+<Rotation>-0.99720585225835834 -0.063207915600952708 0.03981516830385292 0.039894943011303974 9.4735375706540057e-16 0.99920387985742176 -0.063157594506172449 0.99800038046354633 0.0025216761907623747</Rotation>
+<Translation>-0.18668362622328019 0.0047823875702305303 1.0023091571770746</Translation>
+</Transform>
+</Instance>
+<Instance name="Coxa-2" uid="Coxa-2" entityUid="Coxa*:*Default">
+<Transform>
+<Rotation>-0.99800038046354067 1.9401294554500648e-15 0.063207915601040998 1.8935491517866377e-15 1 -7.9684136174481764e-16 -0.063207915601040998 -6.7556068721786069e-16 -0.99800038046354067</Rotation>
+<Translation>-0.11576762384433992 0.014058045428484335 1.033804588750233</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-1" uid="SG90 - Micro Servo 9g - Tower Pro.1-1" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.11061762384424985 -0.0030419545715156537 1.0338045887502427</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-1" uid="SG90 - Micro Servo 9g - Tower Pro.3-1" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>0.99800038046354644 1.8886014580488666e-15 -0.063207915600950432 -1.8441656941193135e-15 1 7.6135074574816564e-16 0.063207915600950432 -6.4326246437481262e-16 0.99800038046354644</Rotation>
+<Translation>-0.11576762384424988 0.01805804542848434 1.0338045887502429</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-2" uid="SG90 - Micro Servo 9g - Tower Pro.1-2" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>0.99800038046354622 0.063207915600953998 1.9150168815807138e-15 -1.8637065019892306e-15 -8.7073087286310369e-16 1 0.063207915600953998 -0.99800038046354622 -7.5118873911604903e-16</Rotation>
+<Translation>-0.1519498469468066 0.0035400114397345149 1.0276552895875692</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-2" uid="SG90 - Micro Servo 9g - Tower Pro.3-2" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>-0.99720585225835801 0.063207915600953984 -0.039815168303855362 0.039894943011306416 -8.7143205204647811e-16 -0.99920387985742154 -0.063157594506173712 -0.99800038046354611 -0.002521676190762657</Rotation>
+<Translation>-0.15575586188699164 0.003540011439726873 1.006271960794445</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-8" uid="SG90 - Micro Servo 9g - Tower Pro.1-8" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>-0.4999999999999909 0 0.86602540378444393 0 1 1.2621616714625096e-16 -0.86602540378444393 1.1613684550937017e-16 -0.4999999999999909</Rotation>
+<Translation>0.011934203020399652 -0.001041954571515704 1.1041557736695451</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-8" uid="SG90 - Micro Servo 9g - Tower Pro.3-8" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>-0.99884678737090393 2.7016135552924682e-16 -0.048011408631957464 2.6445114468268896e-16 1 1.2528645623575678e-16 0.048011408631957464 1.124453023416215e-16 -0.99884678737090393</Rotation>
+<Translation>0.057816948625206491 0.020058045428484342 1.0336045887502412</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-4" uid="SG90 - Micro Servo 9g - Tower Pro.3-4" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>-0.43713034757955666 1.8886014580337284e-15 -0.89939816501090097 1.4041140919085509e-15 1 1.4174151411360046e-15 0.89939816501090097 -6.4326246441919019e-16 -0.43713034757955666</Rotation>
+<Translation>-0.071933083108453186 0.020058045428484338 1.1085158044990342</Translation>
+</Transform>
+</Instance>
+<Instance name="Coxa-3" uid="Coxa-3" entityUid="Coxa*:*Default">
+<Transform>
+<Rotation>-0.43713034757954489 1.8928423940286099e-15 -0.89939816501090708 1.4605305308970555e-15 1 1.3947106233998505e-15 0.89939816501090708 -7.039281398515574e-16 -0.43713034757954489</Rotation>
+<Translation>-0.071933083108454698 0.016058045428484345 1.1085158044990324</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-3" uid="SG90 - Micro Servo 9g - Tower Pro.3-3" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>0.9916946622578009 -0.063207915600952666 -0.11201096488634195 -0.11223539297080781 1.2821779040831719e-15 -0.99368164749314369 0.062808545708962354 0.99800038046354622 -0.0070941652463373042</Rotation>
+<Translation>-0.22433153431281813 0.0063063263059690974 1.0325399614869839</Translation>
+</Transform>
+</Instance>
+<Instance name="Coxa-4" uid="Coxa-4" entityUid="Coxa*:*Default">
+<Transform>
+<Rotation>0.47914530966897556 1.8521604728902097e-15 -0.87773559357144759 -3.292162829134263e-16 1 1.9304424333199395e-15 0.87773559357144759 -6.3599758801481144e-16 0.47914530966897556</Rotation>
+<Translation>0.014509203020399639 0.01605804542848438 1.1086158044990349</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-7" uid="SG90 - Micro Servo 9g - Tower Pro.1-7" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>-1 0 8.1139211228338334e-15 0 1 -1.9705172047554577e-16 -8.1139211228338334e-15 -1.9705172047554555e-16 -1</Rotation>
+<Translation>0.05266694862520651 -0.0010419545715154473 1.0336045887502412</Translation>
+</Transform>
+</Instance>
+<Instance name="Coxa-5" uid="Coxa-5" entityUid="Coxa*:*Default">
+<Transform>
+<Rotation>0.9988467873709036 -1.156801553199996e-15 0.048011408631957839 1.2171423773016094e-15 1 -1.2275665684482879e-15 -0.048011408631957839 1.284587643218397e-15 0.9988467873709036</Rotation>
+<Translation>0.057816948625206907 0.016058045428484338 1.0336045887502419</Translation>
+</Transform>
+</Instance>
+<Instance name="Coxa-6" uid="Coxa-6" entityUid="Coxa*:*Default">
+<Transform>
+<Rotation>0.56733271836900157 -1.675703185537348e-15 0.82348866820863964 1.5953807756207345e-15 1 9.3734354428279381e-16 -0.82348866820863986 7.9154020943818066e-16 0.56733271836900157</Rotation>
+<Translation>0.014509203020399162 0.016058045428484359 0.95879337300144796</Translation>
+</Transform>
+</Instance>
+<Instance name="Coxa-7" uid="Coxa-7" entityUid="Coxa*:*Default">
+<Transform>
+<Rotation>-0.52681916527433381 1.5374119073628227e-15 0.8499773921109044 1.8967480173342708e-16 1 -1.6912068485375453e-15 -0.8499773921109044 -7.2974088692625509e-16 -0.52681916527433381</Rotation>
+<Translation>-0.071933083108449661 0.01605804542848431 0.95889337300144628</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-9" uid="SG90 - Micro Servo 9g - Tower Pro.1-9" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>0.43713034757954439 -0.89939816501090719 1.9133259136708875e-15 -1.3842053638880888e-15 1.454581288607758e-15 0.99999999999999989 -0.89939816501090719 -0.43713034757954439 -6.0911014000739165e-16</Rotation>
+<Translation>-0.091322397621543053 0.0055400114397345136 1.1396019873027108</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-10" uid="SG90 - Micro Servo 9g - Tower Pro.1-10" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>-0.47914530966897551 -0.87773559357144759 2.147684462271638e-15 5.2782184107085021e-16 2.158715126353665e-15 1 -0.8777355935714477 0.47914530966897551 -5.7105021073153137e-16</Rotation>
+<Translation>0.028587347269055416 0.0055400114397344564 1.1424403833301935</Translation>
+</Transform>
+</Instance>
+<Instance name="TIBIA-1" uid="TIBIA-1" entityUid="TIBIA*:*Default">
+<Transform>
+<Rotation>-0.99198127961920679 0.063207915600952694 -0.10944359410410488 0.10966287813765264 0 -0.99396883912855449 -0.062826698493614552 -0.99800038046354644 -0.0069315619458822147</Rotation>
+<Translation>-0.25263672837976453 0.0093848826969156023 1.032751271709432</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-11" uid="SG90 - Micro Servo 9g - Tower Pro.1-11" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>-0.99884678737090338 0.048011408631957679 -1.0185426284362906e-15 -1.2858550637575325e-15 -1.2025493193402394e-15 1 0.048011408631957748 0.99884678737090371 1.2986282625825122e-15</Rotation>
+<Translation>0.094394289370520731 0.0053400114397344082 1.0357008765626261</Translation>
+</Transform>
+</Instance>
+<Instance name="Body Plate-1" uid="Body Plate-1" grounded="true" entityUid="Body Plate*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.028625337503650511 -0.018091954571515655 1.0337045887502414</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-3" uid="SG90 - Micro Servo 9g - Tower Pro.1-3" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>0.99720585225835823 -0.063207915600952652 -0.039815168303853454 -0.03989494301130448 1.3227552070597658e-15 -0.99920387985742165 0.063157594506172379 0.99800038046354633 -0.0025216761907620299</Rotation>
+<Translation>-0.2178622371544848 0.0061008673494589776 1.0118074150709113</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-5" uid="SG90 - Micro Servo 9g - Tower Pro.1-5" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>0.49999999999999628 0 -0.86602540378444082 0 1 0 0.86602540378444082 0 0.49999999999999628</Rotation>
+<Translation>-0.069358083108735369 -0.0010419545715156563 0.96335340383091739</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-4" uid="SG90 - Micro Servo 9g - Tower Pro.1-4" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>0.49999999999999928 0 0.86602540378443904 0 1 0 -0.86602540378443904 0 0.49999999999999928</Rotation>
+<Translation>-0.069358083108571722 -0.001041954571515658 1.1040557736695398</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-5" uid="SG90 - Micro Servo 9g - Tower Pro.3-5" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>0.52681916527432182 1.4627314224010648e-15 -0.84997739211091183 -1.9238795451493224e-15 1 5.2847853426028742e-16 0.84997739211091183 1.3568414982371478e-15 0.52681916527432182</Rotation>
+<Translation>-0.071933083108449286 0.020058045428484342 0.9588933730014465</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-6" uid="SG90 - Micro Servo 9g - Tower Pro.3-6" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>-0.56733271836901256 0 -0.8234886682086322 1.1951926549469975e-16 1 0 0.82348866820863242 0 -0.56733271836901256</Rotation>
+<Translation>0.014509203020399312 0.020058045428484342 0.95879337300144807</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-6" uid="SG90 - Micro Servo 9g - Tower Pro.1-6" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>-0.49999999999999462 0 -0.86602540378444148 1.3877787807814457e-16 1 0 0.86602540378444159 -1.1102230246251565e-16 -0.49999999999999467</Rotation>
+<Translation>0.011934203020666771 -0.0010419545715135798 0.96325340383093239</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-7" uid="SG90 - Micro Servo 9g - Tower Pro.3-7" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>-0.47914530966896324 1.9604123369728979e-15 0.87773559357145448 3.3631448167092007e-16 1 -1.9417537765282375e-15 -0.87773559357145448 -5.6374715275627967e-16 -0.47914530966896324</Rotation>
+<Translation>0.014509203020399514 0.020058045428484335 1.1086158044990351</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-13" uid="SG90 - Micro Servo 9g - Tower Pro.1-13" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>-0.56733271836900157 0.82348866820863964 -1.6241617210338677e-15 -1.5961975465623351e-15 8.7419167906625e-16 1 0.82348866820863986 0.56733271836900157 8.280409304164855e-16</Rotation>
+<Translation>0.038350126015297345 0.0055400114397345353 0.93097419491613242</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-10" uid="SG90 - Micro Servo 9g - Tower Pro.3-10" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>-0.43045572434205104 -0.89939816501090653 -0.076097372859872253 0.17408393922140902 1.3686968225457008e-15 -0.98473081707904131 0.88566508991058068 -0.43713034757954544 0.15657077549360474</Rotation>
+<Translation>-0.11255092019325005 0.0055400114404552132 1.1350104375184658</Translation>
+</Transform>
+</Instance>
+<Instance name="Femur-6" uid="Femur-6" entityUid="Femur*:*Default">
+<Transform>
+<Rotation>-0.52076290160777183 -0.84997739211090451 -0.079651950443161604 -0.15119410168323202 1.7264481764022464e-15 0.98850409387933258 -0.84020613180650772 0.52681916527433392 -0.12851156825126536</Rotation>
+<Translation>-0.087150889277603477 0.00083164669909569877 0.88318467857584237</Translation>
+</Transform>
+</Instance>
+<Instance name="TIBIA-2" uid="TIBIA-2" entityUid="TIBIA*:*Default">
+<Transform>
+<Rotation>-0.43053658670326855 -0.8993981650109063 -0.075638537035783673 0.17303428474962393 2.7883511471982203e-15 -0.98491580163036585 0.88583146467659701 -0.437130347579546 0.15562671818778515</Rotation>
+<Translation>-0.12428388802607919 0.02195530326979395 1.2336140004548857</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-16" uid="SG90 - Micro Servo 9g - Tower Pro.1-16" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>-0.47674755261621438 0.87773559357144726 -0.047874824827136918 0.099917131319119307 -1.9704292935798887e-15 -0.99499576223668307 -0.87334319596788967 -0.47914530966897639 -0.087700822566342485</Rotation>
+<Translation>0.05023290199598994 -0.00072291635872927696 1.2064065188801851</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-19" uid="SG90 - Micro Servo 9g - Tower Pro.1-19" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>0.52076290160777206 -0.8499773921109044 0.079651950443161729 0.15119410168323197 1.5693586093265857e-15 -0.98850409387933258 0.84020613180650772 0.52681916527433392 0.12851156825126522</Rotation>
+<Translation>-0.11278145500222228 -0.0038853076247117083 0.86356617929904211</Translation>
+</Transform>
+</Instance>
+<Instance name="TIBIA-3" uid="TIBIA-3" entityUid="TIBIA*:*Default">
+<Transform>
+<Rotation>0.47867661258856059 -0.87773559357144715 -0.021187929075783894 -0.04422025771350991 2.5500426379869814e-15 -0.99902180597209722 0.87687699785573792 0.47914530966897656 -0.038813694152048765</Rotation>
+<Translation>0.086558709985812804 -0.0025297904316614757 1.2247401109255267</Translation>
+</Transform>
+</Instance>
+<Instance name="Femur-4" uid="Femur-4" entityUid="Femur*:*Default">
+<Transform>
+<Rotation>0.99713075508360538 -0.048011408631957686 -0.05852488280701159 0.058592452363046499 1.4958330797967823e-15 0.99828198647781108 -0.047928924382708543 -0.99884678737090371 0.0028131061731522318</Rotation>
+<Translation>0.13169925541673089 0.0071646503224845216 1.0570344146993846</Translation>
+</Transform>
+</Instance>
+<Instance name="TIBIA-4" uid="TIBIA-4" entityUid="TIBIA*:*Default">
+<Transform>
+<Rotation>-0.52494536905412137 0.8499773921109044 0.044393607749070481 -0.084267260333920929 -8.6257861484704506e-16 -0.99644318896554007 -0.84695418314360293 -0.52681916527433392 0.071625266178957217</Rotation>
+<Translation>-0.15000603430541723 -0.0070936013117228244 0.84735558674379952</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-9" uid="SG90 - Micro Servo 9g - Tower Pro.3-9" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>0.47674755261621438 -0.87773559357144726 -0.047874824827137161 -0.099917131319119626 2.0754714001861624e-15 -0.99499576223668296 0.87334319596788956 0.47914530966897634 -0.08770082256634272</Rotation>
+<Translation>0.012534724589495783 0.005540011439737284 1.1570706876711072</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-20" uid="SG90 - Micro Servo 9g - Tower Pro.1-20" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>-0.99713075508360527 -0.048011408631957679 0.058524882807010466 -0.058592452363045368 1.6210685951142251e-15 -0.99828198647781119 0.047928924382708536 -0.99884678737090371 -0.0028131061731523051</Rotation>
+<Translation>0.16161194530346051 0.0088544821079286386 1.0441333866935267</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-15" uid="SG90 - Micro Servo 9g - Tower Pro.1-15" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>0.43045572434205215 0.89939816501090597 -0.076097372859872656 -0.17408393922140913 -1.5486743831782945e-15 -0.98473081707904131 -0.88566508991058013 0.43713034757954661 0.15657077549360468</Rotation>
+<Translation>-0.13061205085246425 0.016179975800580129 1.1937895818061872</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-14" uid="SG90 - Micro Servo 9g - Tower Pro.3-14" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>0.43033935445116411 0.89939816501090608 -0.076752724939055161 -0.17558315354686349 -2.121100140564135e-15 -0.98446460382816114 -0.88542565820123698 0.43713034757954633 0.15791916610687629</Rotation>
+<Translation>-0.11385159655120343 0.017076508086176261 1.2075742073533766</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-15" uid="SG90 - Micro Servo 9g - Tower Pro.3-15" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>-0.47872985377130184 0.87773559357144793 -0.019948806628126568 0.041634147774307857 -2.071545271685832e-15 -0.9991329229582554 -0.87697452918953978 -0.47914530966897573 -0.036543773409522501</Rotation>
+<Translation>0.071208372916318458 -0.0012374895850260326 1.2007942703053995</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-16" uid="SG90 - Micro Servo 9g - Tower Pro.3-16" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>0.52505852298570443 -0.8499773921109044 0.043034641167508304 0.081687690965266874 1.55575487602587e-15 -0.99665797601020722 0.84713674727568833 0.5268191652743337 0.06943269053421984</Rotation>
+<Translation>-0.13339790691904263 -0.0046639572483803205 0.87035500210752681</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-11" uid="SG90 - Micro Servo 9g - Tower Pro.3-11" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>0.99713075508360538 0.04801140863195788 0.058524882807011513 0.058592452363046429 -1.4904188451979328e-15 -0.99828198647781097 -0.047928924382708737 0.9988467873709036 -0.0028131061731522344</Rotation>
+<Translation>0.10055139104761519 0.0053400114397342078 1.0565292850216983</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-12" uid="SG90 - Micro Servo 9g - Tower Pro.1-12" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>0.52681916527433381 0.84997739211090462 1.5386635847610422e-15 -1.7897444990522326e-16 -1.6993115674164645e-15 1 0.84997739211090462 -0.52681916527433381 -7.4310566530243591e-16</Rotation>
+<Translation>-0.087855070171394212 0.0055400114397344226 0.92589660639381344</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-13" uid="SG90 - Micro Servo 9g - Tower Pro.3-13" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>-0.56725192835300808 0.82348866820863986 -0.0095740854265340472 -0.016875609526024557 8.7419167906624981e-16 0.99985759676222163 0.82337140075601301 0.56733271836900145 0.013896873213794502</Rotation>
+<Translation>0.058647500414100044 0.0055400114397345622 0.93870394863244411</Translation>
+</Transform>
+</Instance>
+<Instance name="Femur-2" uid="Femur-2" entityUid="Femur*:*Default">
+<Transform>
+<Rotation>-0.4304557243420517 0.89939816501090619 0.076097372859872295 0.17408393922140919 -1.2373999394577062e-15 0.98473081707904153 0.88566508991058057 0.43713034757954605 -0.15657077549360487</Rotation>
+<Translation>-0.12775462142587574 0.010961193035613229 1.1617168445538939</Translation>
+</Transform>
+</Instance>
+<Instance name="Femur-5" uid="Femur-5" entityUid="Femur*:*Default">
+<Transform>
+<Rotation>0.56725192835300808 -0.82348866820863986 -0.0095740854265344809 0.016875609526025327 -8.6951439705865609e-16 0.99985759676222163 -0.82337140075601301 -0.56733271836900145 0.01389687321379514</Rotation>
+<Translation>0.077959379679776342 0.0060655380574037403 0.91419784615158028</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-12" uid="SG90 - Micro Servo 9g - Tower Pro.3-12" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>-0.52076290160777206 0.8499773921109044 0.079651950443161409 -0.15119410168323169 -1.7496693192793367e-15 -0.9885040938793328 -0.84020613180650761 -0.52681916527433392 0.12851156825126508</Rotation>
+<Translation>-0.072633665899016792 0.0055400114397343827 0.91040333843715415</Translation>
+</Transform>
+</Instance>
+<Instance name="Femur-3" uid="Femur-3" entityUid="Femur*:*Default">
+<Transform>
+<Rotation>0.47674755261621438 0.87773559357144748 0.047874824827136897 -0.099917131319119487 -1.8485419687131358e-15 0.99499576223668296 0.87334319596788956 -0.47914530966897628 0.08770082256634272</Rotation>
+<Translation>0.025625741075708124 0.0024284727431130534 1.1852259275404045</Translation>
+</Transform>
+</Instance>
+<Instance name="TIBIA-5" uid="TIBIA-5" entityUid="TIBIA*:*Default">
+<Transform>
+<Rotation>0.9975305613494273 0.048011408631958213 -0.051260938491911219 -0.051320121504156581 1.6423396533024928e-16 -0.99868225433758384 -0.047948141806486953 0.9988467873709036 0.0024639513245779715</Rotation>
+<Translation>0.19396865258379262 0.0076622905031519173 1.0194514320565082</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.1-21" uid="SG90 - Micro Servo 9g - Tower Pro.1-21" entityUid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça">
+<Transform>
+<Rotation>-0.56725192835300797 -0.8234886682086402 0.0095740854265344046 -0.016875609526024925 -1.057575904431267e-15 -0.99985759676222152 0.82337140075601334 -0.56733271836900134 -0.013896873213794706</Rotation>
+<Translation>0.085855737248817718 0.0066809759249513885 0.88255404984482033</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-18" uid="SG90 - Micro Servo 9g - Tower Pro.3-18" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>-0.5650519134776959 -0.82348866820863997 0.050820747802003678 -0.089578383471528036 -1.057575904431267e-15 -0.99597977550481798 0.82017805889320294 -0.56733271836900123 -0.073766783705250888</Rotation>
+<Translation>0.071401473780633426 0.0067678853140103945 0.86634296677334066</Translation>
+</Transform>
+</Instance>
+<Instance name="SG90 - Micro Servo 9g - Tower Pro.3-17" uid="SG90 - Micro Servo 9g - Tower Pro.3-17" entityUid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça">
+<Transform>
+<Rotation>-0.99765990809033744 -0.048011408631957929 -0.048678665042856943 0.048734866706620292 1.1553529400548657e-15 -0.99881175041500581 0.047954359095576063 -0.9988467873709036 0.0023398296000744158</Rotation>
+<Translation>0.16573412797000694 0.0091562332375989489 1.0228108855194296</Translation>
+</Transform>
+</Instance>
+<Instance name="TIBIA-6" uid="TIBIA-6" entityUid="TIBIA*:*Default">
+<Transform>
+<Rotation>0.56518156965856636 0.82348866820863975 0.049357944145191519 0.086999995852674719 2.0884016120299898e-15 -0.99620831191153703 -0.82036625603440916 0.56733271836900145 -0.07164351071887512</Rotation>
+<Translation>0.085808889336479968 0.0092026766104246135 0.84190520212569186</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Concentric name="Concentric2">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-1</Uid>
+</InstancePath>
+<Position>-0.0051500000000000018 0.029329646455628161 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-1</Uid>
+</InstancePath>
+<Position>0 -0.0037999999999999978 -2.2204460492503131e-16</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-1</Uid>
+</InstancePath>
+<Position>-0.0051500000000000018 0.019299999999999998 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-1</Uid>
+</InstancePath>
+<Position>0 -0.0017999999999999995 -2.2204460492503131e-16</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric6">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-1</Uid>
+</InstancePath>
+<Position>0.014050000000000021 -0.0013999999999999985 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Coxa-2</Uid>
+</InstancePath>
+<Position>-0.014050000000000021 0.0040000000000000018 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric7">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-1</Uid>
+</InstancePath>
+<Position>-0.014050000000000021 -0.0014000000000000019 -2.2204460492503131e-16</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Coxa-2</Uid>
+</InstancePath>
+<Position>0.014050000000000007 0.0039999999999999983 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident5">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-2</Uid>
+</InstancePath>
+<Position>0 0.0039999999999999983 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric8">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-2</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.029329646455628078 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-2</Uid>
+</InstancePath>
+<Position>0 -0.0038000000000000256 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident12">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-2</Uid>
+</InstancePath>
+<Position>-0.0051500000000000296 0.019300000000000095 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-2</Uid>
+</InstancePath>
+<Position>0 -0.0018000000000000238 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric9">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-2</Uid>
+</InstancePath>
+<Position>-0.014050000000000021 -0.0014000000000000679 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Femur-1</Uid>
+</InstancePath>
+<Position>-0.045191193262308624 0.0020000000000000018 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric10">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-2</Uid>
+</InstancePath>
+<Position>0.014049999999999993 -0.0013999999999998458 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Femur-1</Uid>
+</InstancePath>
+<Position>-0.017091193262310095 0.0019999999999997797 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident13">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-1</Uid>
+</InstancePath>
+<Position>0 0.0019999999999997797 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident14">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-1</Uid>
+</InstancePath>
+<Position>0 0.0010000000000001119 0.0061999999999999989</Position>
+<Axis>0 0 -1.0000000000000002</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-3</Uid>
+</InstancePath>
+<Position>-0.010399999999999993 -0.010549999999999837 -0.0060999999999999995</Position>
+<Axis>0 0 -1.0000000000000002</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident16">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-1</Uid>
+</InstancePath>
+<Position>0 0.01660000000000017 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-3</Uid>
+</InstancePath>
+<Position>-0.015199999999999991 0.0051499999999999879 0.0052500000000000012</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Coincident19">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-3</Uid>
+</InstancePath>
+<Position>-0.01125000000000001 -0.010549999999999837 0.0052500000000000012</Position>
+<Axis>-1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-1</Uid>
+</InstancePath>
+<Position>0.042925179710964143 0.0010000000000001119 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric11">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-3</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.0293296464556283 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-3</Uid>
+</InstancePath>
+<Position>0 -0.0038000000000000256 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident20">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-3</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.019300000000000095 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-3</Uid>
+</InstancePath>
+<Position>0 -0.0018000000000000238 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric15">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-3</Uid>
+</InstancePath>
+<Position>0.014050000000000007 -0.0014000000000000679 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>TIBIA-1</Uid>
+</InstancePath>
+<Position>-0.042452502991419477 0.0020000000000002238 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Parallel name="Parallel9">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-3</Uid>
+</InstancePath>
+<Position>-0.014050000000000007 -0.0014000000000000679 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>TIBIA-1</Uid>
+</InstancePath>
+<Position>-0.014286776045667443 0.0020000000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Coincident name="Coincident22">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>TIBIA-1</Uid>
+</InstancePath>
+<Position>0 0.0020000000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Parallel name="Parallel10">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-3</Uid>
+</InstancePath>
+<Position>-0.0022090722034374677 -0.0014000000000002899 0.0026500000000000048</Position>
+<Axis>-0.054560983521072769 0 0.99851044014432477</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>TIBIA-1</Uid>
+</InstancePath>
+<Position>6.5757967391305572e-05 0.0020000000000000018 0.0011488320197101699</Position>
+<Axis>-0.057145438860429325 0 -0.99836586420883244</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Coincident name="Coincident23">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-1</Uid>
+</InstancePath>
+<Position>-0.010400000000000006 -0.01055 -0.0060999999999999943</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>-0.067942286340599484 0 -0.0059999999999993392</Position>
+<Axis>1.0485439677015348e-14 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident24">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-1</Uid>
+</InstancePath>
+<Position>-0.011249999999999996 -0.01055 0.0052499999999999769</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>-0.093242286340599334 0.0030999999999999986 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident25">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-1</Uid>
+</InstancePath>
+<Position>-0.015200000000000005 0.0051500000000000001 0.0052499999999999769</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>-0.097542286340599499 0.020199999999999999 -0.0079999999999988969</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident32">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>-0.040217295487134777 0.0050999999999999969 0.057658399126728765</Position>
+<Axis>-0.49999999999999928 0 0.86602540378443904</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-4</Uid>
+</InstancePath>
+<Position>0.011250000000000093 -0.01055 -0.0052500000000000879</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident33">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>-0.028774990747592905 0 0.061839745962156023</Position>
+<Axis>-0.86602540378444148 0 -0.49999999999999539</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-4</Uid>
+</InstancePath>
+<Position>0.010400000000000076 -0.01055 0.0060999999999999388</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident34">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>0 0.022199999999999998 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-4</Uid>
+</InstancePath>
+<Position>-0.015200000000000102 0.0051500000000000001 0.0052500000000000324</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric16">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-4</Uid>
+</InstancePath>
+<Position>-0.0051499999999998769 0.029329646455628161 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-4</Uid>
+</InstancePath>
+<Position>0 -0.0038000000000000013 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident35">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-4</Uid>
+</InstancePath>
+<Position>-0.0051499999999998769 0.019299999999999998 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-4</Uid>
+</InstancePath>
+<Position>0 -0.0017999999999999995 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric17">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-8</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.029329646455628161 -1.1102230246251565e-16</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-7</Uid>
+</InstancePath>
+<Position>0 -0.0038000000000000013 0</Position>
+<Axis>1.081869528580645e-16 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident36">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-8</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.019299999999999998 -1.1102230246251565e-16</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-7</Uid>
+</InstancePath>
+<Position>0 -0.0017999999999999995 0</Position>
+<Axis>1.081869528580645e-16 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric18">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-6</Uid>
+</InstancePath>
+<Position>0 -0.0038000000000000013 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-6</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.029329646455628158 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident37">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-6</Uid>
+</InstancePath>
+<Position>0 -0.0017999999999999995 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-6</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.019299999999999994 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric19">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-7</Uid>
+</InstancePath>
+<Position>-0.0051500000000000018 0.029329646455628158 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-8</Uid>
+</InstancePath>
+<Position>0 -0.0038000000000000013 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident38">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-7</Uid>
+</InstancePath>
+<Position>-0.0051500000000000018 0.019299999999999994 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-8</Uid>
+</InstancePath>
+<Position>0 -0.0017999999999999995 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric20">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-5</Uid>
+</InstancePath>
+<Position>0 -0.0038000000000000013 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-5</Uid>
+</InstancePath>
+<Position>-0.0051500000000000989 0.029329646455628161 1.1102230246251565e-16</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident39">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-5</Uid>
+</InstancePath>
+<Position>0 -0.0017999999999999995 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-5</Uid>
+</InstancePath>
+<Position>-0.0051500000000000989 0.019299999999999998 1.1102230246251565e-16</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident43">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>0.039167295593006413 0 0.055839745962155574</Position>
+<Axis>-0.86602540378443815 0 0.500000000000001</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-8</Uid>
+</InstancePath>
+<Position>0.010400000000000076 -0.010550000000000002 0.0060999999999999943</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident45">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>0.029824990641721522 0.0050999999999999969 0.063658399126728771</Position>
+<Axis>0.49999999999999034 0 0.86602540378444426</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-8</Uid>
+</InstancePath>
+<Position>0.011249999999999982 -0.01055 -0.0052500000000000879</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident46">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>0 0.022199999999999998 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-8</Uid>
+</InstancePath>
+<Position>-0.015199999999999991 0.0051500000000000001 0.0052499999999998659</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident48">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>0.067942286340599442 0 0.0059999999999997833</Position>
+<Axis>-3.3923481307990841e-15 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-7</Uid>
+</InstancePath>
+<Position>-0.010399999999999993 -0.01055 -0.0060999999999999943</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident49">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>0.070042286128856976 0.0050999999999999969 0.0060000000000002274</Position>
+<Axis>1 0 8.0953762212250908e-15</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-7</Uid>
+</InstancePath>
+<Position>0.011250000000000003 -0.01055 -0.0052499999999999769</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident50">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>0 0.022199999999999998 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-7</Uid>
+</InstancePath>
+<Position>-0.015200000000000005 0.0051500000000000001 0.0052499999999999769</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident63">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>0.039167295593006024 0 -0.055839745962155796</Position>
+<Axis>-0.86602540378444171 0 -0.49999999999999489</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-6</Uid>
+</InstancePath>
+<Position>-0.010400000000000076 -0.01055 -0.0060999999999999388</Position>
+<Axis>1.1102230246251565e-16 0 -0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident64">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>-0.029824990641721977 0.0050999999999999969 -0.063658399126728549</Position>
+<Axis>-0.49999999999999617 0 -0.86602540378444082</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-5</Uid>
+</InstancePath>
+<Position>0.011249999999999982 -0.01055 -0.0052499999999999769</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident65">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>-0.028774990747593571 0 -0.061839745962155357</Position>
+<Axis>-0.86602540378443471 0 0.50000000000000722</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-5</Uid>
+</InstancePath>
+<Position>-0.010400000000000076 -0.01055 -0.0060999999999999943</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident66">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>0 0.022199999999999998 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-5</Uid>
+</InstancePath>
+<Position>-0.015200000000000213 0.0051500000000000001 0.0052499999999999769</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident68">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>0.04021729548713518 0.0050999999999999969 -0.057658399126728543</Position>
+<Axis>0.50000000000000522 0 -0.86602540378443571</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-6</Uid>
+</InstancePath>
+<Position>0.011249999999999871 -0.010549999999999999 -0.0052499999999999769</Position>
+<Axis>1 0 -1.1102230246251565e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident69">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body Plate-1</Uid>
+</InstancePath>
+<Position>0 0.022199999999999998 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-6</Uid>
+</InstancePath>
+<Position>-0.015200000000000102 0.0051500000000000009 0.0052500000000000324</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric21">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-4</Uid>
+</InstancePath>
+<Position>-0.014049999999999896 -0.0013999999999999985 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Coxa-3</Uid>
+</InstancePath>
+<Position>-0.014050000000000118 0.0040000000000000001 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident70">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-4</Uid>
+</InstancePath>
+<Position>0.014159121967042498 -0.0014000000000000019 0.0019970208802886358</Position>
+<Axis>0.054560983521072859 0 0.99851044014432477</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-3</Uid>
+</InstancePath>
+<Position>0.00015094742500743052 0.0039999999999999966 0.0027624608292567965</Position>
+<Axis>-0.054560983521058926 0 -0.99851044014432577</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident71">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-4</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-3</Uid>
+</InstancePath>
+<Position>0 0.0040000000000000001 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric22">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-7</Uid>
+</InstancePath>
+<Position>0.014049999999999896 -0.0014000000000000019 0</Position>
+<Axis>-1.081869528580645e-16 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Coxa-4</Uid>
+</InstancePath>
+<Position>-0.014050000000000118 0.0039999999999999966 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident72">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-7</Uid>
+</InstancePath>
+<Position>-0.0022090722034373567 -0.0013999999999999985 0.0026500000000000412</Position>
+<Axis>-0.054560983521072692 0 0.99851044014432477</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-4</Uid>
+</InstancePath>
+<Position>0.0001509474250073195 0.0040000000000000001 -0.0027624608292567965</Position>
+<Axis>-0.054560983521086515 0 0.99851044014432422</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident73">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-7</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>-1.081869528580645e-16 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-4</Uid>
+</InstancePath>
+<Position>0 0.0040000000000000001 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric23">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-6</Uid>
+</InstancePath>
+<Position>0.014049999999999896 -0.0013999999999999985 -1.1102230246251565e-16</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Coxa-6</Uid>
+</InstancePath>
+<Position>-0.014049999999999896 0.0039999999999999966 1.1102230246251565e-16</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident74">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-6</Uid>
+</InstancePath>
+<Position>-0.014159121967042165 -0.0013999999999999985 -0.0019970208802887468</Position>
+<Axis>-0.054560983521072748 0 -0.998510440144325</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-6</Uid>
+</InstancePath>
+<Position>0.0001509474250073195 0.0040000000000000001 0.0027624608292569075</Position>
+<Axis>-0.054560983521058815 0 -0.99851044014432544</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident75">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-6</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-6</Uid>
+</InstancePath>
+<Position>0 0.0040000000000000001 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric24">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-8</Uid>
+</InstancePath>
+<Position>-0.014050000000000021 -0.0014000000000000019 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Coxa-5</Uid>
+</InstancePath>
+<Position>0.014050000000000007 0.0039999999999999966 2.2204460492503131e-16</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident76">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-8</Uid>
+</InstancePath>
+<Position>0.0022090722034374538 -0.0013999999999999985 -0.0026499999999998192</Position>
+<Axis>0.054560983521072672 0 -0.99851044014432511</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-5</Uid>
+</InstancePath>
+<Position>-0.00015094742500730562 0.0040000000000000001 0.0027624608292569075</Position>
+<Axis>0.054560983521072901 0 -0.998510440144325</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident77">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-8</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-5</Uid>
+</InstancePath>
+<Position>0 0.0040000000000000001 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric25">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-5</Uid>
+</InstancePath>
+<Position>0.014050000000000007 -0.0013999999999999985 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Coxa-7</Uid>
+</InstancePath>
+<Position>-0.014049999999999896 0.0040000000000000001 -1.1102230246251565e-16</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident78">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-5</Uid>
+</InstancePath>
+<Position>-0.0022090722034373567 -0.0014000000000000019 0.0026500000000000412</Position>
+<Axis>-0.054560983521072692 0 0.99851044014432477</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-7</Uid>
+</InstancePath>
+<Position>0.00015094742500743052 0.0040000000000000001 -0.0027624608292569075</Position>
+<Axis>-0.054560983521086459 0 0.99851044014432422</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident79">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-5</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-7</Uid>
+</InstancePath>
+<Position>0 0.0040000000000000001 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident81">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-2</Uid>
+</InstancePath>
+<Position>0 -0.0044180339887498858 -0.0066000000000001613</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-2</Uid>
+</InstancePath>
+<Position>0.010399999999999993 -0.010550000000000059 0.0060999999999999995</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-2</Uid>
+</InstancePath>
+<Position>0.011249999999999996 -0.010550000000000059 -0.0052500000000000029</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-2</Uid>
+</InstancePath>
+<Position>0.024184513563257209 0 -0.0066000000000001613</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident83">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-2</Uid>
+</InstancePath>
+<Position>0 0 0.008999999999999897</Position>
+<Axis>0 0 1.0000000000000002</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-2</Uid>
+</InstancePath>
+<Position>-0.015200000000000019 0.0051499999999999879 0.0052500000000000012</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident84">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-9</Uid>
+</InstancePath>
+<Position>0.010400000000000187 -0.010550000000000004 0.0060999999999999995</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-3</Uid>
+</InstancePath>
+<Position>0 -0.0044180339887498876 -0.0065999999999999392</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-3</Uid>
+</InstancePath>
+<Position>0.024184513563257237 0 -0.0065999999999999392</Position>
+<Axis>1.0000000000000004 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-9</Uid>
+</InstancePath>
+<Position>0.011250000000000204 -0.010550000000000004 -0.0052500000000000012</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident86">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-3</Uid>
+</InstancePath>
+<Position>0 0 0.009000000000000008</Position>
+<Axis>0 0 1.0000000000000004</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-9</Uid>
+</InstancePath>
+<Position>-0.01519999999999988 0.0051499999999999879 0.0052499999999999995</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance5">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-4</Uid>
+</InstancePath>
+<Position>0.024184513563257348 0 -0.0065999999999999392</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-10</Uid>
+</InstancePath>
+<Position>0.011250000000000204 -0.010550000000000059 -0.0052500000000000021</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident88">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-4</Uid>
+</InstancePath>
+<Position>0 -0.0044180339887498876 -0.0065999999999999392</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-10</Uid>
+</InstancePath>
+<Position>0.010399999999999965 -0.010549999999999948 0.0061000000000000004</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident89">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-4</Uid>
+</InstancePath>
+<Position>1.1102230246251565e-16 0 0.009000000000000008</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-10</Uid>
+</InstancePath>
+<Position>-0.01519999999999988 0.0051499999999999879 0.0052500000000000021</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric27">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-10</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.029329646455628189 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-9</Uid>
+</InstancePath>
+<Position>0 -0.0038000000000001366 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident90">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-10</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.019299999999999984 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-9</Uid>
+</InstancePath>
+<Position>0 -0.0018000000000001348 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident91">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-5</Uid>
+</InstancePath>
+<Position>0 -0.016818033988749891 -0.0065999999999999392</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-11</Uid>
+</InstancePath>
+<Position>-0.0104 -0.010549999999999837 -0.0060999999999999978</Position>
+<Axis>2.0613805936776961e-16 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-5</Uid>
+</InstancePath>
+<Position>0.024184513563257209 0 -0.0065999999999999392</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-11</Uid>
+</InstancePath>
+<Position>0.011249999999999975 -0.010550000000000059 -0.0052500000000000047</Position>
+<Axis>0.99999999999999967 0 -2.0613805936776958e-16</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident93">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-5</Uid>
+</InstancePath>
+<Position>0 0 0.009000000000000119</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-11</Uid>
+</InstancePath>
+<Position>-0.015199999999999991 0.00515000000000021 0.0052500000000000055</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident94">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-6</Uid>
+</InstancePath>
+<Position>1.1102230246251565e-16 -0.0044180339887498876 -0.0066000000000000503</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-13</Uid>
+</InstancePath>
+<Position>0.010399999999999965 -0.010550000000000059 0.0060999999999999995</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance7">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-13</Uid>
+</InstancePath>
+<Position>0.011249999999999871 -0.010549999999999948 -0.0052500000000000021</Position>
+<Axis>1.0000000000000002 1.1102230246251565e-16 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-6</Uid>
+</InstancePath>
+<Position>0.024184513563257348 0 -0.0065999999999999392</Position>
+<Axis>1.0000000000000002 0 -1.1102230246251565e-16</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident96">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-6</Uid>
+</InstancePath>
+<Position>1.1102230246251565e-16 0 0.009000000000000008</Position>
+<Axis>-1.1102230246251565e-16 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-13</Uid>
+</InstancePath>
+<Position>-0.015199999999999991 0.0051499999999999879 0.0052500000000000012</Position>
+<Axis>-1.1102230246251565e-16 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident97">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-7</Uid>
+</InstancePath>
+<Position>1.1102230246251565e-16 -0.0044180339887498858 -0.0066000000000000503</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-12</Uid>
+</InstancePath>
+<Position>0.010399999999999965 -0.010549999999999948 0.0060999999999999995</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance8">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-12</Uid>
+</InstancePath>
+<Position>0.011249999999999982 -0.010549999999999948 -0.0052500000000000021</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-7</Uid>
+</InstancePath>
+<Position>0.024184513563257348 0 -0.0066000000000000503</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident99">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Coxa-7</Uid>
+</InstancePath>
+<Position>1.1102230246251565e-16 0 0.008999999999999897</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-12</Uid>
+</InstancePath>
+<Position>-0.015200000000000102 0.0051500000000000989 0.0052500000000000012</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric29">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-13</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.029329646455628189 0</Position>
+<Axis>-1.1102230246251565e-16 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-13</Uid>
+</InstancePath>
+<Position>0 -0.0037999999999999146 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident100">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-13</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.019300000000000095 0</Position>
+<Axis>1.1102230246251565e-16 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-13</Uid>
+</InstancePath>
+<Position>0 -0.0017999999999999128 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric30">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-12</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.029329646455628189 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-12</Uid>
+</InstancePath>
+<Position>-1.1102230246251565e-16 -0.0038000000000000256 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident101">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-12</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.019299999999999984 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-12</Uid>
+</InstancePath>
+<Position>-1.1102230246251565e-16 -0.0018000000000000238 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric31">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-11</Uid>
+</InstancePath>
+<Position>-0.0051499999999999949 0.0293296464556283 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-11</Uid>
+</InstancePath>
+<Position>0 -0.0038000000000000256 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident102">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-11</Uid>
+</InstancePath>
+<Position>-0.0051500000000000087 0.019300000000000095 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-11</Uid>
+</InstancePath>
+<Position>0 -0.0017999999999998018 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric32">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-9</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.029329646455628133 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-10</Uid>
+</InstancePath>
+<Position>0 -0.0037999999999999146 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident103">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-9</Uid>
+</InstancePath>
+<Position>-0.0051499999999997659 0.019299999999999984 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-10</Uid>
+</InstancePath>
+<Position>0 -0.0018000000000000238 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric33">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-9</Uid>
+</InstancePath>
+<Position>0.014049999999999896 -0.0014000000000000679 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Femur-3</Uid>
+</InstancePath>
+<Position>-0.017091193262310123 0.0020000000000000018 0</Position>
+<Axis>1.1102230246251565e-16 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident104">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-9</Uid>
+</InstancePath>
+<Position>-0.014159121967042276 -0.0014000000000001789 -0.0019970208802886497</Position>
+<Axis>-0.054560983521072873 0 -0.99851044014432477</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-3</Uid>
+</InstancePath>
+<Position>-0.00024365167196660487 0.0019999999999998908 0.0044590240592575769</Position>
+<Axis>0.054560983521072519 0 -0.99851044014432488</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident105">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-9</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-3</Uid>
+</InstancePath>
+<Position>0 0.0019999999999998908 0</Position>
+<Axis>1.1102230246251565e-16 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric35">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-11</Uid>
+</InstancePath>
+<Position>0.014050000000000007 -0.0013999999999998458 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Femur-4</Uid>
+</InstancePath>
+<Position>-0.017091193262310109 0.0020000000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident106">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-11</Uid>
+</InstancePath>
+<Position>-0.0022090722034374607 -0.0014000000000000679 0.0026500000000000013</Position>
+<Axis>-0.05456098352107272 0 0.99851044014432488</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-4</Uid>
+</InstancePath>
+<Position>-0.0002436516719665216 0.0020000000000002238 -0.0044590240592575891</Position>
+<Axis>0.054560983521072803 0 0.998510440144325</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident107">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-11</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-4</Uid>
+</InstancePath>
+<Position>0 0.0020000000000002238 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric36">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-13</Uid>
+</InstancePath>
+<Position>-0.014050000000000007 -0.0013999999999999568 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Femur-5</Uid>
+</InstancePath>
+<Position>-0.017091193262310123 0.0020000000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident109">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-13</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-5</Uid>
+</InstancePath>
+<Position>1.1102230246251565e-16 0.0020000000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident110">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-13</Uid>
+</InstancePath>
+<Position>0.0022090722034374677 -0.0013999999999998458 -0.0026500000000000013</Position>
+<Axis>0.054560983521072658 0 -0.998510440144325</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-5</Uid>
+</InstancePath>
+<Position>-0.00024365167196660487 0.0020000000000000018 -0.0044590240592575874</Position>
+<Axis>0.054560983521072755 0 0.998510440144325</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric37">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-12</Uid>
+</InstancePath>
+<Position>-0.014050000000000007 -0.0013999999999999568 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Femur-6</Uid>
+</InstancePath>
+<Position>-0.045191193262308582 0.0019999999999998908 0</Position>
+<Axis>-2.2204460492503131e-16 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident111">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-12</Uid>
+</InstancePath>
+<Position>0.0022090722034374677 -0.0013999999999999568 -0.0026499999999999996</Position>
+<Axis>0.054560983521072637 0 -0.99851044014432488</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-6</Uid>
+</InstancePath>
+<Position>-0.028932121058871885 0.0019999999999998908 0.0026500000000000135</Position>
+<Axis>-0.054560983521072776 0 -0.99851044014432477</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident112">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-12</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-6</Uid>
+</InstancePath>
+<Position>0 0.0020000000000000018 0</Position>
+<Axis>-2.2204460492503131e-16 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric39">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-10</Uid>
+</InstancePath>
+<Position>0.014050000000000118 -0.0013999999999999568 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Femur-2</Uid>
+</InstancePath>
+<Position>-0.017091193262310345 0.0019999999999999463 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident113">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-10</Uid>
+</InstancePath>
+<Position>-0.0022090722034373567 -0.0013999999999999568 0.0026500000000000135</Position>
+<Axis>-0.05456098352107272 0 0.99851044014432466</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-2</Uid>
+</InstancePath>
+<Position>-0.00024365167196682691 0.0020000000000000573 -0.0044590240592575769</Position>
+<Axis>0.054560983521072817 0 0.998510440144325</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident114">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-10</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-2</Uid>
+</InstancePath>
+<Position>0 0.0020000000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric40">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-15</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.029329646455628133 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-14</Uid>
+</InstancePath>
+<Position>2.2204460492503131e-16 -0.0037999999999999701 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric41">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-14</Uid>
+</InstancePath>
+<Position>0.014050000000000118 -0.0013999999999999013 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>TIBIA-2</Uid>
+</InstancePath>
+<Position>-0.042452502991419339 0.0020000000000000018 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident115">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-14</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>TIBIA-2</Uid>
+</InstancePath>
+<Position>0 0.0020000000000000573 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Parallel name="Parallel15">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-14</Uid>
+</InstancePath>
+<Position>-0.0022090722034373567 -0.0013999999999999568 0.0026500000000000135</Position>
+<Axis>-0.054560983521072692 0 0.99851044014432488</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>TIBIA-2</Uid>
+</InstancePath>
+<Position>6.5757967391499861e-05 0.0020000000000000573 0.0011488320197101942</Position>
+<Axis>-0.057145438860429332 0 -0.99836586420883255</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Coincident name="Coincident116">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-15</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.019299999999999984 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-14</Uid>
+</InstancePath>
+<Position>2.2204460492503131e-16 -0.0017999999999999683 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Parallel name="Parallel16">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-14</Uid>
+</InstancePath>
+<Position>-0.014049999999999896 -0.0013999999999999568 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>TIBIA-2</Uid>
+</InstancePath>
+<Position>-0.014286776045667304 0.0020000000000000018 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Concentric name="Concentric42">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-16</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.029329646455628189 0</Position>
+<Axis>-1.1102230246251565e-16 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-15</Uid>
+</InstancePath>
+<Position>0 -0.0037999999999999146 0</Position>
+<Axis>-1.1102230246251565e-16 -1 1.0061396160665481e-16</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric43">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-15</Uid>
+</InstancePath>
+<Position>0.014049999999999896 -0.0013999999999999568 0</Position>
+<Axis>1.1102230246251565e-16 1 -1.0061396160665481e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>TIBIA-3</Uid>
+</InstancePath>
+<Position>-0.042452502991419339 0.0020000000000000018 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident117">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-15</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1.1102230246251565e-16 1 -1.0061396160665481e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>TIBIA-3</Uid>
+</InstancePath>
+<Position>0 0.0020000000000000018 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Parallel name="Parallel17">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-15</Uid>
+</InstancePath>
+<Position>-0.0022090722034375787 -0.0013999999999999568 0.0026499999999999996</Position>
+<Axis>-0.054560983521072644 0 0.99851044014432488</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>TIBIA-3</Uid>
+</InstancePath>
+<Position>6.5757967391055772e-05 0.0019999999999998908 0.0011488320197101734</Position>
+<Axis>-0.057145438860429346 0 -0.99836586420883244</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Coincident name="Coincident118">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-16</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.019299999999999984 0</Position>
+<Axis>1.1102230246251565e-16 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-15</Uid>
+</InstancePath>
+<Position>0 -0.0018000000000000238 0</Position>
+<Axis>-1.1102230246251565e-16 -1 1.0061396160665481e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Parallel name="Parallel18">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-15</Uid>
+</InstancePath>
+<Position>-0.014050000000000118 -0.0013999999999999568 0</Position>
+<Axis>1.1102230246251565e-16 1 -1.0061396160665481e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>TIBIA-3</Uid>
+</InstancePath>
+<Position>-0.014286776045667526 0.0019999999999998908 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Distance name="Distance9">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-2</Uid>
+</InstancePath>
+<Position>0.018294206837478733 0.0010000000000000564 0</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-15</Uid>
+</InstancePath>
+<Position>0.011249999999999982 -0.010550000000000004 -0.0052500000000000047</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident120">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-2</Uid>
+</InstancePath>
+<Position>0 0.0010000000000000564 -0.0062000000000000111</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-15</Uid>
+</InstancePath>
+<Position>0.010400000000000187 -0.010550000000000004 0.0060999999999999943</Position>
+<Axis>0 0 0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident121">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-2</Uid>
+</InstancePath>
+<Position>0 0.016599999999999948 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-15</Uid>
+</InstancePath>
+<Position>-0.01519999999999988 0.0051499999999999324 0.0052500000000000047</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance10">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-3</Uid>
+</InstancePath>
+<Position>0.018294206837478511 0.00099999999999988987 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-16</Uid>
+</InstancePath>
+<Position>0.011249999999999982 -0.010550000000000059 -0.0052500000000000047</Position>
+<Axis>1 1.1102230246251565e-16 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident123">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-3</Uid>
+</InstancePath>
+<Position>-2.2204460492503131e-16 0.00099999999999988987 -0.0062000000000000111</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-16</Uid>
+</InstancePath>
+<Position>0.010399999999999965 -0.010549999999999948 0.0061000000000000221</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident124">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-3</Uid>
+</InstancePath>
+<Position>0 0.016599999999999948 0</Position>
+<Axis>1.1102230246251565e-16 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-16</Uid>
+</InstancePath>
+<Position>-0.015200000000000102 0.0051499999999999879 0.0052500000000000185</Position>
+<Axis>-1.1102230246251565e-16 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric44">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-19</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.029329646455628078 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-16</Uid>
+</InstancePath>
+<Position>-1.1102230246251565e-16 -0.0038000000000000256 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric45">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-16</Uid>
+</InstancePath>
+<Position>0.014049999999999896 -0.0013999999999999568 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>TIBIA-4</Uid>
+</InstancePath>
+<Position>-0.04245250299141945 0.0020000000000001128 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident125">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-16</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>TIBIA-4</Uid>
+</InstancePath>
+<Position>0 0.0020000000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Parallel name="Parallel19">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-16</Uid>
+</InstancePath>
+<Position>-0.0022090722034374677 -0.0013999999999999568 0.0026500000000000065</Position>
+<Axis>-0.054560983521072678 0 0.99851044014432477</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>TIBIA-4</Uid>
+</InstancePath>
+<Position>6.5757967391388839e-05 0.0020000000000000018 0.0011488320197101665</Position>
+<Axis>-0.057145438860429353 0 -0.99836586420883244</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Coincident name="Coincident126">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-19</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.019299999999999984 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-16</Uid>
+</InstancePath>
+<Position>0 -0.0018000000000000238 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Parallel name="Parallel20">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-16</Uid>
+</InstancePath>
+<Position>-0.014050000000000007 -0.0013999999999999568 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>TIBIA-4</Uid>
+</InstancePath>
+<Position>-0.014286776045667415 0.0020000000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Concentric name="Concentric46">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-20</Uid>
+</InstancePath>
+<Position>-0.0051500000000000157 0.0293296464556283 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-17</Uid>
+</InstancePath>
+<Position>0 -0.0038000000000002476 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric47">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-17</Uid>
+</InstancePath>
+<Position>0.014050000000000021 -0.0014000000000000679 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>TIBIA-5</Uid>
+</InstancePath>
+<Position>-0.042452502991419477 0.0020000000000000018 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident127">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-17</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>TIBIA-5</Uid>
+</InstancePath>
+<Position>0 0.0020000000000000018 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Parallel name="Parallel21">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-17</Uid>
+</InstancePath>
+<Position>-0.0022090722034374538 -0.0014000000000000679 0.0026499999999999996</Position>
+<Axis>-0.054560983521072678 0 0.99851044014432477</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>TIBIA-5</Uid>
+</InstancePath>
+<Position>6.5757967391333327e-05 0.0020000000000000018 0.0011488320197101717</Position>
+<Axis>-0.057145438860429359 0 -0.99836586420883255</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Coincident name="Coincident128">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-20</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.019300000000000095 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-17</Uid>
+</InstancePath>
+<Position>0 -0.0018000000000002458 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Parallel name="Parallel22">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-17</Uid>
+</InstancePath>
+<Position>-0.014049999999999993 -0.0014000000000000679 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>TIBIA-5</Uid>
+</InstancePath>
+<Position>-0.014286776045667415 0.0020000000000000018 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Concentric name="Concentric48">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-21</Uid>
+</InstancePath>
+<Position>-0.0051499999999999879 0.029329646455628189 0</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-18</Uid>
+</InstancePath>
+<Position>0 -0.0038000000000000256 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric49">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-18</Uid>
+</InstancePath>
+<Position>0.014050000000000007 -0.0013999999999999568 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>TIBIA-6</Uid>
+</InstancePath>
+<Position>-0.042452502991419561 0.0020000000000000018 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident129">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-18</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>TIBIA-6</Uid>
+</InstancePath>
+<Position>0 0.0020000000000000018 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Parallel name="Parallel23">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-18</Uid>
+</InstancePath>
+<Position>-0.0022090722034374677 -0.0013999999999999568 0.0026499999999999996</Position>
+<Axis>-0.054560983521072685 0 0.99851044014432466</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>TIBIA-6</Uid>
+</InstancePath>
+<Position>6.5757967391388839e-05 0.0020000000000000018 0.0011488320197101803</Position>
+<Axis>-0.05714543886042938 0 -0.99836586420883244</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Coincident name="Coincident130">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-21</Uid>
+</InstancePath>
+<Position>-0.0051500000000000989 0.019299999999999984 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-18</Uid>
+</InstancePath>
+<Position>0 -0.0017999999999999128 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Parallel name="Parallel24">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.3-18</Uid>
+</InstancePath>
+<Position>-0.014050000000000118 -0.0013999999999999568 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>TIBIA-6</Uid>
+</InstancePath>
+<Position>-0.014286776045667415 0.0019999999999998908 0</Position>
+<Axis>0 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Distance name="Distance11">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-4</Uid>
+</InstancePath>
+<Position>0.018294206837478594 0.00099999999999988987 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-20</Uid>
+</InstancePath>
+<Position>0.011249999999999982 -0.010550000000000059 -0.0052500000000000047</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident136">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-4</Uid>
+</InstancePath>
+<Position>0 0.016599999999999948 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-20</Uid>
+</InstancePath>
+<Position>-0.015199999999999991 0.0051499999999999879 0.0052500000000000038</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance13">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-5</Uid>
+</InstancePath>
+<Position>0.018294206837478622 0.0010000000000000009 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-21</Uid>
+</InstancePath>
+<Position>0.011249999999999871 -0.010549999999999948 -0.0052500000000000047</Position>
+<Axis>1.0000000000000002 1.1102230246251565e-16 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident138">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-5</Uid>
+</InstancePath>
+<Position>0 0.0010000000000000009 0.0062000000000000041</Position>
+<Axis>0 0 -1.0000000000000002</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-21</Uid>
+</InstancePath>
+<Position>-0.010400000000000076 -0.010549999999999948 -0.0061000000000000013</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident139">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-5</Uid>
+</InstancePath>
+<Position>0 0.016600000000000059 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-21</Uid>
+</InstancePath>
+<Position>-0.015199999999999991 0.0051499999999999879 0.0052499999999999995</Position>
+<Axis>0 -1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance14">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-6</Uid>
+</InstancePath>
+<Position>0.018294206837478622 0.00099999999999988987 0</Position>
+<Axis>1 -2.2204460492503131e-16 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-19</Uid>
+</InstancePath>
+<Position>0.011249999999999982 -0.010549999999999948 -0.0052500000000000185</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Coincident name="Coincident141">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-6</Uid>
+</InstancePath>
+<Position>1.1102230246251565e-16 0.0010000000000000009 -0.0061999999999999972</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-19</Uid>
+</InstancePath>
+<Position>0.010399999999999965 -0.010549999999999948 0.0060999999999999943</Position>
+<Axis>0 0 1.0000000000000002</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident142">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-6</Uid>
+</InstancePath>
+<Position>1.1102230246251565e-16 0.016599999999999948 0</Position>
+<Axis>-2.2204460492503131e-16 1.0000000000000002 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-19</Uid>
+</InstancePath>
+<Position>-0.015200000000000102 0.0051499999999999879 0.0052499999999999908</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident144">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Femur-4</Uid>
+</InstancePath>
+<Position>0 0.00099999999999988987 -0.0062000000000000033</Position>
+<Axis>0 0 1.0000000000000002</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>SG90 - Micro Servo 9g - Tower Pro.1-20</Uid>
+</InstancePath>
+<Position>0.01040000000000002 -0.010549999999999837 0.0061000000000000047</Position>
+<Axis>0 0 1.0000000000000002</Axis>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="Body Plate" uid="Body Plate*:*Default" version="938">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Body Plate.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.1284361716830604</Mass>
+<CenterOfMass>0.0002748052601250023 0.0066570806659738161 -0.00015914786336855197</CenterOfMass>
+<Inertia>0.00031124063073441029 0.00061274100805240985 0.00031178261807471232 -1.1563266524599278e-07 -4.8996550410790118e-06 -4.7045590248265171e-07</Inertia>
+</MassProperties>
+<GeometryFile name="Body Plate_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Diffuse r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Specular r="0.12549019607843137" g="0.12549019607843137" b="0.12549019607843137" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Coxa" uid="Coxa*:*Default" version="462">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Coxa.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0089543675421135619</Mass>
+<CenterOfMass>0.013843543934390324 -0.0019054857432229651 -0.00025274416214785445</CenterOfMass>
+<Inertia>8.6059396387337184e-07 3.9657333190218376e-06 4.3032634084877048e-06 -1.9308003337116315e-08 5.1101680905933879e-08 1.0352787581494252e-06</Inertia>
+</MassProperties>
+<GeometryFile name="Coxa_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.50196078431372548" g="0.50196078431372548" b="1" a="1"/>
+<Diffuse r="0.50196078431372548" g="0.50196078431372548" b="1" a="1"/>
+<Specular r="0.25098039215686274" g="0.25098039215686274" b="0.5" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Femur" uid="Femur*:*Default" version="344">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Femur.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.007413172713340902</Mass>
+<CenterOfMass>0.0045571518442419669 0.0039179744664671759 -3.7865292352538016e-05</CenterOfMass>
+<Inertia>4.9386665878185939e-07 8.0735612787317259e-06 7.7844298625734342e-06 -3.9793061971312281e-10 1.4891223714257e-08 -2.9839904686342823e-07</Inertia>
+</MassProperties>
+<GeometryFile name="Femur_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SG90 - Micro Servo 9g - Tower Pro.1" uid="SG90 - Micro Servo 9g - Tower Pro.1*:*Peça" version="955">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SG90 - Micro Servo 9g - Tower Pro.1.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0091584736665449133</Mass>
+<CenterOfMass>-0.00038667472342104365 0.0020269706530009379 -1.768660188605567e-07</CenterOfMass>
+<Inertia>5.8762972824204564e-07 5.3718087278484144e-07 9.0101256417469957e-07 -2.0455189876139541e-11 -8.9871629704903672e-12 4.3281936569420224e-08</Inertia>
+</MassProperties>
+<GeometryFile name="SG90 - Micro Servo 9g - Tower Pro.1_Peça_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="0.30000001192092896" g="0.30000001192092896" b="0.30000001192092896" a="1"/>
+<Emissive r="0.29999999999999999" g="0.29999999999999999" b="0.29999999999999999" a="1"/>
+<Shininess>0.5</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SG90 - Micro Servo 9g - Tower Pro.3" uid="SG90 - Micro Servo 9g - Tower Pro.3*:*Peça" version="434">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SG90 - Micro Servo 9g - Tower Pro.3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00029309801201905951</Mass>
+<CenterOfMass>0 -0.0011149592120342563 0</CenterOfMass>
+<Inertia>1.0458573733715824e-09 1.842625392165165e-08 1.7846190784482344e-08 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="SG90 - Micro Servo 9g - Tower Pro.3_Peça_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="0.30000001192092896" g="0.30000001192092896" b="0.30000001192092896" a="1"/>
+<Emissive r="0.29999999999999999" g="0.29999999999999999" b="0.29999999999999999" a="1"/>
+<Shininess>0.5</Shininess>
+</VisualProperties>
+</Part>
+<Part name="TIBIA" uid="TIBIA*:*Default" version="224">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="TIBIA.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0062446000280328672</Mass>
+<CenterOfMass>0.00093021504774577063 0.0029127892653966828 -2.0943131693709981e-06</CenterOfMass>
+<Inertia>2.6232798445492524e-07 6.1958518622060521e-06 5.9688353787254225e-06 1.1289145676656269e-12 1.6379821324359204e-08 -1.5931247733500127e-08</Inertia>
+</MassProperties>
+<GeometryFile name="TIBIA_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
