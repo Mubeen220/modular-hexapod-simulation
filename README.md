@@ -4,7 +4,16 @@ A master's research project on a lightweight six-legged robot with **18 revolute
 
 ![Simscape animation showing the two alternating tripods](media/tripod-preview.gif)
 
-[CAD render](media/hexapod-cad.png) · [Full tripod demo (AVI)](media/alternating-tripod.avi) · [Single-leg demo (AVI)](media/single-leg.avi) · [Project poster (PDF)](docs/project-poster.pdf)
+*The two tripods alternate every second in a two-second cycle. The chassis stays in place in this simulation.*
+
+[Run the simulation](#run-the-simulation) · [Watch the single-leg test](media/single-leg.avi) · [Download the full tripod demo](media/alternating-tripod.avi) · [View the poster](docs/project-poster.pdf)
+
+## From CAD to gait simulation
+
+| Mechanical design | Static structural analysis | Gait simulation |
+| :---: | :---: | :---: |
+| ![SolidWorks render of the hexapod](media/hexapod-cad.png) | ![SolidWorks SimulationXpress von Mises stress plot for the body plate](media/chassis-stress.jpg) | ![Simscape model with the six leg subsystems](media/simscape-model.png) |
+| The SolidWorks assembly combines a perforated chassis with six lattice-legged modules. | SimulationXpress estimates stress and deflection in the four PLA parts under separate static loads. | Simscape coordinates 18 revolute joints with prescribed position trajectories. |
 
 ## Run the simulation
 
@@ -17,18 +26,35 @@ out = run_demo;
 
 Open the Mechanics Explorer or Multibody Explorer for the model to view the motion. If the viewer does not open automatically, use the model's Simscape Multibody visualization controls. The launcher loads the CAD-based assembly and supplies the joint trajectories. The STEP files needed by the assembly sit beside the model.
 
-Try a standing pose or a slower tripod cycle:
+### Try a slower gait
+
+Change just the period from **2 to 3 seconds**. Compare the time between tripod swaps in the baseline and the slower run. The interval increases from **1 to 1.5 seconds**.
 
 ```matlab
-out = run_demo(Mode="neutral", Duration=5);
-out = run_demo(Period=3, Duration=12, Amplitudes=[0.20 0.30 0.40]);
+out = run_demo(Period=3);
 ```
 
-Periods and durations are in seconds. Amplitudes are in radians, in **coxa, femur, tibia** order. The original MATLAB scripts remain alongside the launcher for comparison.
+Use `run_demo(Mode="neutral", Duration=5)` to hold the standing pose for five seconds. Periods and durations are in seconds. Amplitudes are in radians, in **coxa, femur, tibia** order. The original MATLAB scripts remain alongside the launcher for comparison.
 
 ## What the demos show
 
 Each leg uses a coxa, femur, and tibia. The full demo alternates legs **1, 3, 5** with **2, 4, 6** on a two-second cycle. The chassis stays in place during this demonstration of joint coordination. The single-leg recording shows articulation from the side.
+
+### Tripod groups from above
+
+The positions below follow the URDF chassis frame, with **+X up** and **+Y to the right**.
+
+| | | |
+| :---: | :---: | :---: |
+| | 🟠 **2** | |
+| 🔵 **1** | | 🔵 **3** |
+| | **Chassis** | |
+| 🟠 **6** | | 🟠 **4** |
+| | 🔵 **5** | |
+
+🔵 **Tripod A** moves during the first half of each cycle. 🟠 **Tripod B** moves during the second half.
+
+![Coxa, femur, and tibia joint-angle traces from the gait simulation](media/joint-trajectories.png)
 
 The demo prescribes joint positions. Ground contact, forward displacement, and dynamic walking stability are open validation tasks. The URDF is a geometry and kinematic export with zero-valued joint limits. See the [URDF notes](ros/README.md) before using it for motion.
 
