@@ -1,10 +1,10 @@
 # Modular Hexapod Simulation
 
-A master's research project on a lightweight six-legged robot with **18 revolute joints**. The project includes the SolidWorks design, static analysis of PLA components, a MATLAB/Simscape Multibody model, and a ROS URDF export.
+A master's research project on a lightweight six-legged robot with **18 revolute joints**. Lattice features in the legs and cutouts in the chassis remove material to reduce mass. The project includes the SolidWorks design, static analysis of PLA components, a MATLAB/Simscape Multibody model, and a ROS URDF export.
 
 ![Simscape animation showing the two alternating tripods](media/tripod-preview.gif)
 
-[CAD render](media/hexapod-cad.png) ? [Full tripod demo (AVI)](media/alternating-tripod.avi) · [Single-leg demo (AVI)](media/single-leg.avi) · [Project poster (PDF)](docs/project-poster.pdf)
+[CAD render](media/hexapod-cad.png) · [Full tripod demo (AVI)](media/alternating-tripod.avi) · [Single-leg demo (AVI)](media/single-leg.avi) · [Project poster (PDF)](docs/project-poster.pdf)
 
 ## Run the simulation
 
@@ -32,7 +32,13 @@ Each leg uses a coxa, femur, and tibia. The full demo alternates legs **1, 3, 5*
 
 The demo prescribes joint positions. Ground contact, forward displacement, and dynamic walking stability are open validation tasks. The URDF is a geometry and kinematic export with zero-valued joint limits. See the [URDF notes](ros/README.md) before using it for motion.
 
-## Structural results
+## Lightweight design and structural results
+
+The SolidWorks design uses open lattice features in the leg segments and a perforated body plate to reduce mass. The close-up shows the lattice openings and the solid regions around the joints and servo mounts.
+
+![SolidWorks leg assembly showing open lattice features in the leg segments](media/leg-cad.png)
+
+In the static PLA studies, the **coxa had the lowest factor of safety (4.60)** and the **femur had the largest displacement (1.064 mm)** under the modeled loads.
 
 | PLA component | Peak von Mises stress (MPa) | Max. displacement (mm) | Min. factor of safety |
 | --- | ---: | ---: | ---: |
