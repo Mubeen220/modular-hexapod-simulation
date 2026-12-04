@@ -66,12 +66,14 @@ The SolidWorks design uses open lattice features in the leg segments and a perfo
 
 In the static PLA studies, the **coxa had the lowest factor of safety (4.60)** and the **femur had the largest displacement (1.064 mm)** under the modeled loads.
 
-| PLA component | Peak von Mises stress (MPa) | Max. displacement (mm) | Min. factor of safety |
-| --- | ---: | ---: | ---: |
-| Body plate | 0.296 | 0.00503 | 202.9 |
-| Coxa | 13.05 | 0.798 | 4.60 |
-| Femur | 10.70 | 1.064 | 5.61 |
-| Tibia | 0.461 | 0.00582 | 130.3 |
+| PLA component | CAD mass (g) | Peak von Mises stress (MPa) | Max. displacement (mm) | Min. factor of safety |
+| --- | ---: | ---: | ---: | ---: |
+| Body plate | 160.55 | 0.296 | 0.00503 | 202.9 |
+| Coxa | 12.12 | 13.05 | 0.798 | 4.60 |
+| Femur | 9.83 | 10.70 | 1.064 | 5.61 |
+| Tibia | 7.81 | 0.461 | 0.00582 | 130.3 |
+
+The **estimated PLA structural mass is 339.10 g**, calculated from one body plate and six sets of leg segments using the unrounded CAD masses. This subtotal excludes motors, fasteners, and electronics. A solid reference design would be needed to quantify the mass saved by the lattice.
 
 These are separate static SimulationXpress load cases, using the fixtures and PLA properties documented in the [structural studies](docs/structural-studies). See also the [material comparison](docs/material-comparison.pdf).
 
