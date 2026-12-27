@@ -6,3 +6,5 @@
 *.SLDASM binary
 *.slx binary
 *.STL binary
+*.mp4 binary
+*.gif binary

@@ -1,13 +1,26 @@
 <launch>
-  <arg
-    name="model" />
   <param
     name="robot_description"
     textfile="$(find Hexapod_URDF)/urdf/Hexapod_URDF.urdf" />
   <node
     name="joint_state_publisher_gui"
     pkg="joint_state_publisher_gui"
-    type="joint_state_publisher_gui" />
+    type="joint_state_publisher_gui">
+    <rosparam param="zeros">
+      Leg1_Femur: -0.6
+      Leg1_Tibia: -2.1
+      Leg2_Femur: -0.6
+      Leg2_Tibia: -2.1
+      Leg3_Femur: -0.6
+      Leg3_Tibia: -2.1
+      Leg4_Femur: -0.6
+      Leg4_Tibia: -2.1
+      Leg5_Femur: -0.6
+      Leg5_Tibia: -2.1
+      Leg6_Femur: -0.6
+      Leg6_Tibia: -2.1
+    </rosparam>
+  </node>
   <node
     name="robot_state_publisher"
     pkg="robot_state_publisher"
@@ -16,5 +29,5 @@
     name="rviz"
     pkg="rviz"
     type="rviz"
-    args="-d $(find Hexapod_URDF)/urdf.rviz" />
+    args="-d $(find Hexapod_URDF)/config/hexapod.rviz" />
 </launch>

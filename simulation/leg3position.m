@@ -26,8 +26,8 @@ coxa = zeros(size(t));
 % Forward sweep during swing
 coxa(swing) = -0.18 * sin(pi*t(swing)/(T/2));
 
-% Smooth return to neutral during stance
-coxa(stance) = -0.18 * cos(pi*(t(stance)-T/2)/(T/2)) + 0.18;
+% The swing profile already ends at neutral, so hold it during stance
+coxa(stance) = 0;
 
 %% ======================================
 % FEMUR – lift

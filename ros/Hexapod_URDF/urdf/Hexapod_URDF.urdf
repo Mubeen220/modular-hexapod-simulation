@@ -97,10 +97,10 @@
     <axis
       xyz="0 0 -1" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg1_Femur">
@@ -155,10 +155,10 @@
     <axis
       xyz="0.87774 0.47915 0" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg1_Tibia">
@@ -213,10 +213,10 @@
     <axis
       xyz="-0.877735593571453 -0.479145309668966 0" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-2.6180"
+      upper="0.5236"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg2_Coxa">
@@ -271,10 +271,10 @@
     <axis
       xyz="0 0 -1" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg2_Femur">
@@ -329,10 +329,10 @@
     <axis
       xyz="-0.0480114086319572 0.998846787370904 0" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg2_Tibia">
@@ -387,10 +387,10 @@
     <axis
       xyz="0.0480114086319567 -0.998846787370904 0" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-2.6180"
+      upper="0.5236"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg3_Coxa">
@@ -445,10 +445,10 @@
     <axis
       xyz="0 0 -1" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg3_Femur">
@@ -503,10 +503,10 @@
     <axis
       xyz="-0.823488668208638 0.567332718369004 0" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg3_Tibia">
@@ -561,10 +561,10 @@
     <axis
       xyz="0.82349 -0.56733 0" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-2.6180"
+      upper="0.5236"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg4_Coxa">
@@ -619,10 +619,10 @@
     <axis
       xyz="0 0 -1" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg4_Femur">
@@ -677,10 +677,10 @@
     <axis
       xyz="-0.84998 -0.52682 0" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg4_Tibia">
@@ -735,10 +735,10 @@
     <axis
       xyz="0.84998 0.52682 0" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-2.6180"
+      upper="0.5236"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg5_Coxa">
@@ -793,10 +793,10 @@
     <axis
       xyz="0 0 -1" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg5_Femur">
@@ -851,10 +851,10 @@
     <axis
       xyz="-0.063208 -0.998 0" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg5_Tibia">
@@ -909,10 +909,10 @@
     <axis
       xyz="0.063208 0.998 0" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-2.6180"
+      upper="0.5236"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg6_Coxa">
@@ -967,10 +967,10 @@
     <axis
       xyz="0 0 -1" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg6_Femur">
@@ -1025,10 +1025,10 @@
     <axis
       xyz="0.8994 -0.43713 0" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-1.5708"
+      upper="1.5708"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
   <link
     name="Leg6_Tibia">
@@ -1083,9 +1083,9 @@
     <axis
       xyz="-0.8994 0.43713 0" />
     <limit
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
+      lower="-2.6180"
+      upper="0.5236"
+      effort="0.176"
+      velocity="10.47" />
   </joint>
 </robot>

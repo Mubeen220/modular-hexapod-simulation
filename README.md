@@ -1,12 +1,20 @@
-# Modular Hexapod Simulation
+<h1 align="center">Six Legs, 18 Joints</h1>
+<h3 align="center">A lightweight hexapod robot, from CAD to tripod gait</h3>
+
+<p align="center">
+  <img alt="SolidWorks" src="https://img.shields.io/badge/CAD-SolidWorks-c1121f">
+  <img alt="MATLAB Simscape" src="https://img.shields.io/badge/Simulation-MATLAB%20Simscape-e16737">
+  <img alt="ROS 1 URDF" src="https://img.shields.io/badge/Export-ROS%201%20URDF-22314e">
+  <img alt="PLA" src="https://img.shields.io/badge/Structure-339%20g%20PLA-2a9d8f">
+</p>
 
 A master's research project on a lightweight six-legged robot with **18 revolute joints**. Lattice features in the legs and cutouts in the chassis remove material to reduce mass. The project includes the SolidWorks design, static analysis of PLA components, a MATLAB/Simscape Multibody model, and a ROS URDF export.
 
-![Simscape animation showing the two alternating tripods](media/tripod-preview.gif)
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/Mubeen220/modular-hexapod-simulation@main/media/alternating-tripod.mp4"><img src="media/tripod-preview.gif" width="720" alt="Simscape animation showing the two alternating tripods"></a></p>
 
 *The two tripods alternate every second in a two-second cycle. The chassis stays in place in this simulation.*
 
-[Run the simulation](#run-the-simulation) · [Watch the single-leg test](media/single-leg.avi) · [Download the full tripod demo](media/alternating-tripod.avi) · [View the poster](docs/project-poster.pdf)
+[Run the simulation](#run-the-simulation) · [Watch the tripod gait](https://cdn.jsdelivr.net/gh/Mubeen220/modular-hexapod-simulation@main/media/alternating-tripod.mp4) · [Watch the single-leg test](https://cdn.jsdelivr.net/gh/Mubeen220/modular-hexapod-simulation@main/media/single-leg.mp4) · [View the poster](docs/project-poster.pdf)
 
 ## From CAD to gait simulation
 
@@ -56,7 +64,7 @@ The positions below follow the URDF chassis frame, with **+X up** and **+Y to th
 
 ![Coxa, femur, and tibia joint-angle traces from the gait simulation](media/joint-trajectories.png)
 
-The demo prescribes joint positions. Ground contact, forward displacement, and dynamic walking stability are open validation tasks. The URDF is a geometry and kinematic export with zero-valued joint limits. See the [URDF notes](ros/README.md) before using it for motion.
+The demo prescribes joint positions. Ground contact, forward displacement, and dynamic walking stability are open validation tasks. The URDF joint limits are estimates from typical SG90 servo figures, not measurements. See the [URDF notes](ros/README.md) before using it for motion.
 
 ## Lightweight design and structural results
 
@@ -86,6 +94,7 @@ These are separate static SimulationXpress load cases, using the fixtures and PL
 | [ros/](ros) | URDF, STL meshes, and ROS 1 launch files |
 | [docs/](docs) | Poster, material comparison, structural studies, and references |
 | [media/](media) | Demo recordings, assembly renders, and simulation figures |
+| [tests/](tests) | Automated checks of the URDF joints, files, and standing pose |
 
 To extend the project, see [Contributing](CONTRIBUTING.md) and the [model and gait notes](simulation/README.md). A reuse license is pending confirmation of the sharing rights for the project files.
 

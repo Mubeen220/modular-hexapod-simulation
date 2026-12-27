@@ -42,8 +42,9 @@ sB(swingB) = sin(pi * phaseB(swingB) / (Tgait/2));
 % ===============================
 % Swing → forward
 % Stance → backward
-coxaA = step * ( sA - (~swingA) );
-coxaB = step * ( sB - (~swingB) );
+% Cosine sweeps join at both phase changes, so the angle never jumps
+coxaA = -step * cos(2*pi*phaseA/Tgait);
+coxaB = -step * cos(2*pi*phaseB/Tgait);
 
 %% ===============================
 % LEG LIFT
