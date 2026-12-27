@@ -62,7 +62,9 @@ The positions below follow the URDF chassis frame, with **+X up** and **+Y to th
 
 🔵 **Tripod A** moves during the first half of each cycle. 🟠 **Tripod B** moves during the second half.
 
-![Coxa, femur, and tibia joint-angle traces from the gait simulation](media/joint-trajectories.png)
+![Commanded coxa, femur, and tibia angles for one leg of each tripod](media/joint-trajectories.png)
+
+*Commanded joint angles, calculated from the default settings in [`run_demo.m`](simulation/run_demo.m). These are inputs to the simulation, not recorded output.*
 
 The demo prescribes joint positions. Ground contact, forward displacement, and dynamic walking stability are open validation tasks. The URDF joint limits are estimates from typical SG90 servo figures, not measurements. See the [URDF notes](ros/README.md) before using it for motion.
 
